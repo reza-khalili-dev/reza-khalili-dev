@@ -47,7 +47,7 @@ Currently available for freelance projects, consulting, and remote collaboration
 
 ## 🔥 Highlighted Projects
 
-- 📦 [**django-easycart-ng**](https://github.com/reza-khalili-dev/django-easycart-ng) — A lightweight, reusable shopping cart package for Django projects. Published on PyPI with full admin integration, wishlist support, and clean API. [![PyPI version](https://badge.fury.io/py/django-easycart-ng.svg)](https://badge.fury.io/py/django-easycart-ng)
+- 📦 [**django-easycart-ng**](https://github.com/reza-khalili-dev/django-easycart-ng) — A lightweight, reusable shopping cart package for Django projects. Published on PyPI with full admin integration, wishlist support, and clean API. [![PyPI](https://img.shields.io/pypi/v/django-easycart-ng)](https://pypi.org/project/django-easycart-ng/)
 - 🛍️ **Clothing E-commerce with Django** — Full-featured online store with variable products (size/color), smart cart, Zarinpal gateway, auto PDF invoice, and modular architecture with 7 Django apps.
 - 🤖 **Bale Smart Shop Bot** — E-commerce bot with isolated shopping carts, inventory management, RBAC admin panel, and State Machine ordering flow.
 - 🎓 [**Learnevo LMS**](https://github.com/reza-khalili-dev/Learnevo) — Language school management system with student/teacher panels, online exams, course management, and progress tracking.
