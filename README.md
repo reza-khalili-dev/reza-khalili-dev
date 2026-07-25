@@ -8,20 +8,20 @@
 
 ## 🧠 About Me
 
-Full-Stack Python & Django Developer, I build high-performance web applications, e-commerce platforms, WordPress sites, automation bots, and web scrapers — with a deep focus on **Python, Django, WordPress, PostgreSQL and MySQL**.
+Full-Stack Python & Django Developer, I build high-performance web applications, e-commerce platforms, automation bots, and web scrapers — with a deep focus on **Python, Django, PostgreSQL and MySQL**.
 
 Currently available for freelance projects, consulting, and remote collaboration.
 
 🌐 **Website:** [reza-khalili.ir](https://reza-khalili.ir)  
-💬 **Telegram:** [@Khalili_reza_dev](https://t.me/Khalili_reza_dev)
+💬 **Telegram:** [@Khalili_reza_dev](https://t.me/Khalili_reza_dev)  
+💼 **LinkedIn:** [linkedin.com/in/reza-khalili-developer](https://www.linkedin.com/in/reza-khalili-developer/)
 
 ---
 
 ## 💼 Core Services
 
 - ⚡ **Web Applications** — LMS, booking systems, dashboards & SaaS platforms
-- 🛒 **E-commerce Development** — custom online stores with Django or WooCommerce/WordPress
-- 🎨 **WordPress Development** — corporate, e-commerce & multilingual WordPress sites
+- 🛒 **E-commerce Development** — custom online stores with Django
 - 🤖 **Messenger Bots** — Telegram & Bale bots with admin panel, shopping cart & payment
 - 🕷️ **Web Scraping & Automation** — custom scrapers, crawlers, and data pipelines
 - 🔍 **SEO & Performance** — technical SEO, speed optimization, Core Web Vitals
@@ -31,7 +31,6 @@ Currently available for freelance projects, consulting, and remote collaboration
 ## 🏗️ Tech Stack
 
 **Backend:** Python, Django, Django REST Framework, Celery, Redis  
-**CMS & E-commerce:** WordPress, WooCommerce, Elementor  
 **Frontend:** HTML5, CSS3, Bootstrap, JavaScript  
 **Database:** PostgreSQL, SQLite, MySQL  
 **DevOps & Tools:** Git, GitHub, Nginx, Gunicorn, Linux, VPS  
@@ -42,6 +41,7 @@ Currently available for freelance projects, consulting, and remote collaboration
 
 ## 🔥 Highlighted Projects
 
+- 📦 [**django-easycart-ng**](https://github.com/reza-khalili-dev/django-easycart-ng) — A lightweight, reusable shopping cart package for Django projects. Published on PyPI with full admin integration, wishlist support, and clean API. [![PyPI version](https://badge.fury.io/py/django-easycart-ng.svg)](https://badge.fury.io/py/django-easycart-ng)
 - 🛍️ **Clothing E-commerce with Django** — Full-featured online store with variable products (size/color), smart cart, Zarinpal gateway, auto PDF invoice, and modular architecture with 7 Django apps.
 - 🤖 **Bale Smart Shop Bot** — E-commerce bot with isolated shopping carts, inventory management, RBAC admin panel, and State Machine ordering flow.
 - 🎓 [**Learnevo LMS**](https://github.com/reza-khalili-dev/Learnevo) — Language school management system with student/teacher panels, online exams, course management, and progress tracking.
@@ -49,6 +49,12 @@ Currently available for freelance projects, consulting, and remote collaboration
 - 🍽️ [**Balad Restaurant Scraper**](https://github.com/reza-khalili-dev/balad-restaurant-scraper) — Restaurant data extraction bot for Balad platform — menu, prices, and location data.
 - 🌍 [**Worldfood Moscow Scraper**](https://github.com/reza-khalili-dev/worldfood-moscow-scraper) — International trade fair scraper extracting exhibitor & product data from Worldfood Moscow.
 - 🌐 [**Gulfood Exhibitor Scraper**](https://github.com/reza-khalili-dev/gulfood-exhibitor-scraper) — Automated crawler for Gulfood exhibition — company profiles, contacts, and product catalogs.
+
+---
+
+## 📦 Open Source Packages
+
+- [**django-easycart-ng**](https://github.com/reza-khalili-dev/django-easycart-ng) — A lightweight and flexible shopping cart for Django with wishlist support. Available on PyPI. [![PyPI version](https://badge.fury.io/py/django-easycart-ng.svg)](https://badge.fury.io/py/django-easycart-ng)
 
 ---
 
