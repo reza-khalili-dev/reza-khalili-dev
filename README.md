@@ -1,4 +1,4 @@
-# Reza Khalili — Full-Stack Python & Django Developer 👨‍💻
+# Reza Khalili — Python/Django Backend Developer | Open Source Contributor | PyPI Package Author 👨‍💻
 
 [![GitHub](https://img.shields.io/badge/GitHub-reza--khalili--dev-black?logo=github)](https://github.com/reza-khalili-dev)
 [![Website](https://img.shields.io/badge/Website-reza--khalili.ir-orange)](https://reza-khalili.ir)
@@ -8,9 +8,19 @@
 
 ## 🧠 About Me
 
-Full-Stack Python & Django Developer, I build high-performance web applications, e-commerce platforms, automation bots, and web scrapers — with a deep focus on **Python, Django, PostgreSQL and MySQL**.
+About
+Backend Developer specializing in Python, Django, and Django REST Framework with experience building production-ready web applications, reusable open-source packages, and scalable REST APIs.
+I enjoy designing clean backend architectures, developing reusable software, and solving real-world business problems through Django applications.
 
-Currently available for freelance projects, consulting, and remote collaboration.
+My recent work includes:
+• Publishing django-easycart-ng, an open-source Django shopping cart package on PyPI.
+• Building a complete e-commerce platform with product variants, payment integration, and invoice generation.
+• Developing Learnevo, a multi-role Learning Management System (LMS).
+• Contributing to open-source Django projects on GitHub.
+
+Core technologies:
+Python • Django • Django REST Framework • PostgreSQL • Git • GitHub • SQLite • HTML/CSS
+
 
 🌐 **Website:** [reza-khalili.ir](https://reza-khalili.ir)  
 💬 **Telegram:** [@Khalili_reza_dev](https://t.me/Khalili_reza_dev)  
