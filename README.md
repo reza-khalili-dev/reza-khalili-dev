@@ -39,6 +39,12 @@ Currently available for freelance projects, consulting, and remote collaboration
 
 ---
 
+## 📦 Open Source Packages
+
+- [**django-easycart-ng**](https://github.com/reza-khalili-dev/django-easycart-ng) — A lightweight and flexible shopping cart for Django with wishlist support. Available on PyPI. [![PyPI version](https://badge.fury.io/py/django-easycart-ng.svg)](https://badge.fury.io/py/django-easycart-ng)
+
+---
+
 ## 🔥 Highlighted Projects
 
 - 📦 [**django-easycart-ng**](https://github.com/reza-khalili-dev/django-easycart-ng) — A lightweight, reusable shopping cart package for Django projects. Published on PyPI with full admin integration, wishlist support, and clean API. [![PyPI version](https://badge.fury.io/py/django-easycart-ng.svg)](https://badge.fury.io/py/django-easycart-ng)
@@ -52,11 +58,6 @@ Currently available for freelance projects, consulting, and remote collaboration
 
 ---
 
-## 📦 Open Source Packages
-
-- [**django-easycart-ng**](https://github.com/reza-khalili-dev/django-easycart-ng) — A lightweight and flexible shopping cart for Django with wishlist support. Available on PyPI. [![PyPI version](https://badge.fury.io/py/django-easycart-ng.svg)](https://badge.fury.io/py/django-easycart-ng)
-
----
 
 ## 📊 GitHub Stats
 
