@@ -5,6 +5,20 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Reza_Khalili-blue?logo=linkedin)](https://www.linkedin.com/in/reza-khalili-developer/)
 
 ---
+<img src="https://mauriciospark.github.io/coreIcons/fotos/python.png" height="45" alt="python logo"/> |
+<img src="https://mauriciospark.github.io/coreIcons/fotos/html.png" height="45" alt="html logo"/>
+<img src="https://mauriciospark.github.io/coreIcons/fotos/css.png" height="45" alt="css logo"/>
+<img src="https://mauriciospark.github.io/coreIcons/fotos/javascript.png" height="45" alt="javascript logo"/>
+<img src="https://mauriciospark.github.io/coreIcons/fotos/django.png" height="45" alt="django logo"/>
+<img src="https://mauriciospark.github.io/coreIcons/fotos/celery.png" height="45" alt="celery logo"/>
+<img src="https://mauriciospark.github.io/coreIcons/fotos/postgresql.png" height="45" alt="postgresql logo"/>
+<img src="https://mauriciospark.github.io/coreIcons/fotos/mysql.png" height="45" alt="mysql logo"/>
+<img src="https://mauriciospark.github.io/coreIcons/fotos/git.png" height="45" alt="git logo"/>
+<img src="https://mauriciospark.github.io/coreIcons/fotos/github.png" height="45" alt="github logo"/>
+<img src="https://mauriciospark.github.io/coreIcons/fotos/linux.png" height="45" alt="linux logo"/>
+<img src="https://mauriciospark.github.io/coreIcons/fotos/nginx.png" height="45" alt="nginx logo"/>
+
+---
 
 ## 🧠 About Me
 
